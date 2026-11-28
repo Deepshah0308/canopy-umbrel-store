@@ -1,0 +1,29 @@
+manifestVersion: 1
+id: canopy-teslamate
+category: automation
+name: TeslaMate
+version: "4.5.0"
+tagline: "Your Tesla's drives, charging and battery health, logged at home"
+icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/teslamate.svg
+description: >-
+  TeslaMate records everything your Tesla does: every drive with its route on a map, every charging session and what it cost, efficiency, battery health over time, vampire drain, software updates and more. All of it stays in a database on your Umbrel instead of a third-party service.
+
+
+  Sign in with your Tesla account tokens on first open (TeslaMate explains how to get them). It's designed to let the car fall asleep, so it won't drain your battery. The dashboards are at http://umbrel.local:7423 (sign in with the username and password shown on this page); to link to them from TeslaMate's menu, enter that address under Settings → URLs → Dashboards.
+developer: TeslaMate contributors
+website: https://docs.teslamate.org
+repo: https://github.com/teslamate-org/teslamate
+port: 7419
+defaultUsername: "umbrel"
+deterministicPassword: true
+releaseNotes: >-
+  TeslaMate 4.5.0, new to Umbrel.
+dependencies: []
+support: https://github.com/Deepshah0308/canopy-umbrel-store/issues
+gallery:
+  - https://canopystore.app/gallery/canopy-teslamate/1.webp
+  - https://canopystore.app/gallery/canopy-teslamate/2.webp
+  - https://canopystore.app/gallery/canopy-teslamate/3.webp
+path: ""
+submitter: Deepshah0308
+submission: https://github.com/Deepshah0308/canopy-umbrel-store

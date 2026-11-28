@@ -35,6 +35,10 @@ ACCEPTED_CLASHES = {
     # Jellyfin's port since YAMS 1.0: changing it would make everyone re-add the server on
     # every TV and phone. Only matters if Denny's Emby is installed too.
     ("canopy-yams", 8097, "denny-emby"),
+    # UniFi devices only talk to these fixed ports. Only matters if Denny's UniFi or FilePizza is installed too.
+    ("canopy-unifi", 3478, "denny-unifi"),
+    ("canopy-unifi", 10001, "denny-unifi"),
+    ("canopy-unifi", 3478, "denny-filepizza"),
 }
 
 

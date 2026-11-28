@@ -1,0 +1,45 @@
+version: "3.7"
+
+networks:
+  db: {}
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: canopy-metabase_metabase_1
+      APP_PORT: 3000
+      # stays behind the Umbrel login too, so nobody else on your network can finish the first-run setup before you
+
+  metabase:
+    image: metabase/metabase:v0.65.7.4@sha256:ded17382dc43fc267958010035f61b0e446cf715edc943ec3df49dd30a20e611
+    restart: on-failure
+    environment:
+      MB_DB_TYPE: postgres
+      MB_DB_HOST: canopy-metabase_db_1
+      MB_DB_PORT: "5432"
+      MB_DB_DBNAME: metabase
+      MB_DB_USER: metabase
+      MB_DB_PASS: ${APP_SEED}
+      MB_ANON_TRACKING_ENABLED: "false"
+      MB_CHECK_FOR_UPDATES: "false"
+    networks: [default, db]
+    depends_on:
+      db:
+        condition: service_healthy
+
+  # Metabase's own settings and saved questions live here; its built-in H2 file isn't safe for long-term use
+  db:
+    image: postgres:17.12-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    restart: on-failure
+    environment:
+      POSTGRES_USER: metabase
+      POSTGRES_PASSWORD: ${APP_SEED}
+      POSTGRES_DB: metabase
+      PGDATA: /var/lib/postgresql/data/pgdata
+    volumes:
+      - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data
+    networks: [db]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "metabase"]
+      interval: 10s
+      start_period: 30s

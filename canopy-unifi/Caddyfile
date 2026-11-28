@@ -1,0 +1,15 @@
+# UniFi only serves HTTPS with its own certificate; Umbrel's proxy speaks plain HTTP to apps.
+:8000 {
+	reverse_proxy https://unifi:8443 {
+		transport http {
+			tls_insecure_skip_verify
+		}
+		# "unifi" rather than the container name: Java's TLS rejects server names with underscores
+		header_up Host {upstream_hostport}
+		# UniFi drops requests whose Origin or Referer doesn't match its own https address
+		header_up Origin https://unifi:8443
+		header_up Referer https://unifi:8443/
+		# its session cookie is marked Secure, which browsers drop over plain HTTP
+		header_down Set-Cookie "(?i);\s*secure" ""
+	}
+}

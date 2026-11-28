@@ -1,0 +1,29 @@
+manifestVersion: 1
+id: canopy-metabase
+category: developer
+name: Metabase
+version: "0.65.7.4"
+tagline: "Charts and dashboards from your data, no code needed"
+icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/metabase.svg
+description: >-
+  Metabase turns your databases into charts, dashboards and answers anyone can read. Pick a table, filter and group it with clicks, or write SQL if you like, then pin the results to a dashboard that stays up to date.
+
+
+  Connect it to Postgres, MySQL, MariaDB, SQLite, MongoDB and more, including the databases of other apps on your Umbrel. On first open, create your Metabase account; it sits behind your Umbrel login as well. Metabase needs about 1 GB of memory, and its first start takes a few minutes.
+developer: Metabase
+website: https://www.metabase.com
+repo: https://github.com/metabase/metabase
+port: 7417
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: >-
+  Metabase 0.65.7.4, new to Umbrel.
+dependencies: []
+support: https://github.com/Deepshah0308/canopy-umbrel-store/issues
+gallery:
+  - https://canopystore.app/gallery/canopy-metabase/1.webp
+  - https://canopystore.app/gallery/canopy-metabase/2.webp
+  - https://canopystore.app/gallery/canopy-metabase/3.webp
+path: ""
+submitter: Deepshah0308
+submission: https://github.com/Deepshah0308/canopy-umbrel-store

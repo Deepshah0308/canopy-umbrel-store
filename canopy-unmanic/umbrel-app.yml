@@ -1,0 +1,31 @@
+manifestVersion: 1
+id: canopy-unmanic
+category: media
+name: Unmanic
+version: "0.4.1"
+tagline: "Shrinks and converts your media library automatically"
+icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/png/unmanic.png
+description: >-
+  Unmanic watches your video library and fixes files the way you want them: convert to H.265 or AV1 to save space, remove unwanted audio and subtitle languages, strip ads and chapters, or make files play directly on your TVs and phones without transcoding.
+
+
+  Pick what to do from its plugin library, point it at a folder and it works through the files in the background. Your Umbrel's Downloads folder is available as /library, so with YAMS set the library to /library/media/movies or /library/media/tv. Add workers under Settings → Workers to start processing. Unmanic replaces files in place, so try it on a small folder first. The free version handles up to two libraries; more need an Unmanic supporter account.
+developer: Josh Sunnex
+website: https://docs.unmanic.app
+repo: https://github.com/Unmanic/unmanic
+port: 7418
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: >-
+  Unmanic 0.4.1, new to Umbrel.
+dependencies: []
+permissions:
+  - STORAGE_DOWNLOADS
+support: https://github.com/Deepshah0308/canopy-umbrel-store/issues
+gallery:
+  - https://canopystore.app/gallery/canopy-unmanic/1.webp
+  - https://canopystore.app/gallery/canopy-unmanic/2.webp
+  - https://canopystore.app/gallery/canopy-unmanic/3.webp
+path: ""
+submitter: Deepshah0308
+submission: https://github.com/Deepshah0308/canopy-umbrel-store

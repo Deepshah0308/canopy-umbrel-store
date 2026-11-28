@@ -64,6 +64,10 @@ It's also the home of **YAMS**, a complete media server (Jellyfin, Sonarr, Radar
 | **Bigcapital** | Accounting, invoicing and inventory for small businesses | Not on any Umbrel store |
 | **Grist** | Spreadsheets that work like a database, an Airtable alternative | The other package is on 1.7.16, no longer maintained, with a database password that's the same on every install |
 | **Listmonk** | Newsletters and mailing lists, a Mailchimp alternative | Not on any Umbrel store |
+| **TeslaMate** | Your Tesla's drives, charging and battery health, with Grafana dashboards | Not on any Umbrel store |
+| **Metabase** | Charts and dashboards from your databases, no code needed | Not on any Umbrel store |
+| **Unmanic** | Shrinks and converts your media library automatically | Not on any Umbrel store |
+| **UniFi Network** | Controller for Ubiquiti Wi-Fi, switches and gateways | Big Bear has 10.5; Denny's is on 9.0, no longer maintained, and doesn't open the port devices check in on. This one is 10.6 and its database runs on a Raspberry Pi 4 and on CPUs without AVX |
 
 The website always shows each app's current version and when it was last updated.
 <!-- --8<-- [end:apps] -->

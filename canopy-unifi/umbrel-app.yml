@@ -1,0 +1,32 @@
+manifestVersion: 1
+id: canopy-unifi
+category: networking
+name: UniFi Network
+version: "10.6.109"
+tagline: "Run the controller for your Ubiquiti Wi-Fi, switches and gateways"
+icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/unifi.svg
+description: >-
+  UniFi Network is Ubiquiti's controller for UniFi access points, switches and gateways. Set up and update your devices, see every client on your network, create Wi-Fi networks and guest portals, and watch traffic and statistics, without buying a Cloud Key.
+
+
+  On first open, name your server and either sign in with a UI account or choose Advanced Setup to create a local account. To adopt devices, go to Settings → Device Updates & Settings → Inform Host Override and enter your Umbrel's IP address, then adopt them from the Devices page. Devices on another network can be pointed at it with set-inform http://<your-umbrel-ip>:8080/inform.
+
+
+  Ubiquiti says upcoming UniFi Network versions won't support this standalone server and recommends UniFi OS Server instead, which can't run as an Umbrel app. Canopy keeps it updated for as long as Ubiquiti releases updates for it.
+developer: Ubiquiti
+website: https://ui.com/download/releases/network-server
+repo: https://github.com/linuxserver/docker-unifi-network-application
+port: 7422
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: >-
+  UniFi Network 10.6.109, new to Umbrel.
+dependencies: []
+support: https://github.com/Deepshah0308/canopy-umbrel-store/issues
+gallery:
+  - https://canopystore.app/gallery/canopy-unifi/1.webp
+  - https://canopystore.app/gallery/canopy-unifi/2.webp
+  - https://canopystore.app/gallery/canopy-unifi/3.webp
+path: ""
+submitter: Deepshah0308
+submission: https://github.com/Deepshah0308/canopy-umbrel-store

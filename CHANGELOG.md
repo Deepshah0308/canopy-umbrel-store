@@ -1,5 +1,13 @@
 # Changelog
 
+## Canopy (28 November 2026)
+Four apps Umbrel users asked for that aren't in Umbrel's own store:
+- **New app: TeslaMate 4.5.0**, a data logger for your Tesla with 24 Grafana dashboards for drives, charging, efficiency and battery health, on port 7419 (dashboards on 7423). Asked for on umbrel-apps (#481).
+- **New app: Metabase 0.65.7.4**, charts and dashboards from your databases without code, on port 7417. Asked for in Umbrel's app-request thread.
+- **New app: Unmanic 0.4.1**, which converts and shrinks your media library in the background (for example to H.265), on port 7418. It sees your Downloads folder, so it works on YAMS libraries. Asked for on umbrel-apps (#806).
+- **New app: UniFi Network 10.6.109**, the controller for Ubiquiti access points, switches and gateways, on port 7422. Devices check in on port 8080. Asked for in Umbrel's app-request thread.
+- All four install and run on amd64 and arm64.
+
 ## Grist 1.7.22-1 (23 November 2026)
 - **Fixed:** on some machines (seen on arm64), Grist's check for its formula sandbox could hang, so Grist never started. The check now gives up after 30 seconds and Grist starts without the sandbox.
 - Grist and Listmonk now show screenshots on their Umbrel App Store pages.

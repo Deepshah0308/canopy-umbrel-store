@@ -1,0 +1,20 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: canopy-unmanic_unmanic_1
+      APP_PORT: 8888
+      # Unmanic has no login of its own, so it stays behind your Umbrel login
+
+  unmanic:
+    image: josh5/unmanic:0.4.1@sha256:36a705923193db6b8ca7abd5b57b81a7309d04aedd320ec0ef4e9ac5970be885
+    restart: on-failure
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - ${APP_DATA_DIR}/data/config:/config
+      - ${APP_DATA_DIR}/data/cache:/tmp/unmanic
+      # the same Downloads folder YAMS, Jellyfin and the file manager use
+      - ${UMBREL_ROOT}/data/storage/downloads:/library

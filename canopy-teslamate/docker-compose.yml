@@ -1,0 +1,77 @@
+version: "3.7"
+
+networks:
+  db: {}
+
+x-db: &db
+  DATABASE_USER: teslamate
+  DATABASE_PASS: ${APP_PASSWORD}
+  DATABASE_NAME: teslamate
+  DATABASE_HOST: canopy-teslamate_db_1
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: canopy-teslamate_teslamate_1
+      APP_PORT: 4000
+      # TeslaMate has no login of its own, so it stays behind your Umbrel login
+
+  teslamate:
+    image: teslamate/teslamate:4.5.0@sha256:a285b02171a789cf2af5075502d2ec9034b58a42db777a30ae86aef2d0c12af4
+    restart: on-failure
+    environment:
+      <<: *db
+      # encrypts the Tesla API tokens stored in the database
+      ENCRYPTION_KEY: ${APP_SEED}
+      MQTT_HOST: canopy-teslamate_mosquitto_1
+      # it listens on IPv6 by default, which Docker networks here may not have
+      HTTP_BINDING_ADDRESS: 0.0.0.0
+    volumes:
+      - ${APP_DATA_DIR}/data/import:/opt/app/import
+    cap_drop: [all]
+    networks: [default, db]
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: postgres:18.7-trixie@sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328
+    restart: on-failure
+    environment:
+      POSTGRES_USER: teslamate
+      POSTGRES_PASSWORD: ${APP_PASSWORD}
+      POSTGRES_DB: teslamate
+    volumes:
+      - ${APP_DATA_DIR}/data/db:/var/lib/postgresql
+    networks: [db]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "teslamate"]
+      interval: 10s
+      start_period: 30s
+
+  # TeslaMate's dashboards; opened from TeslaMate's menu, signs in with the username and password on the App Store page
+  grafana:
+    image: teslamate/grafana:4.5.0@sha256:598c65f4fbefaccc213d16fde5b86b5e71366bd391c00b28ff64b976e0841dde
+    restart: on-failure
+    user: "1000:1000"
+    environment:
+      <<: *db
+      GF_SECURITY_ADMIN_USER: umbrel
+      GF_SECURITY_ADMIN_PASSWORD: ${APP_PASSWORD}
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_ANALYTICS_CHECK_FOR_UPDATES: "false"
+    ports:
+      - 7423:3000
+    volumes:
+      - ${APP_DATA_DIR}/data/grafana:/var/lib/grafana
+    networks: [default, db]
+
+  # private message bus between TeslaMate and other apps; not reachable from your network
+  mosquitto:
+    image: eclipse-mosquitto:2.0.23@sha256:6a332cc7a8dbe011cbc076180cbb76b37c6f0f55809682ea08e7980ef0112ad9
+    restart: on-failure
+    command: mosquitto -c /mosquitto-no-auth.conf
+    user: "1000:1000"
+    volumes:
+      - ${APP_DATA_DIR}/data/mosquitto:/mosquitto/data
+    networks: [db]

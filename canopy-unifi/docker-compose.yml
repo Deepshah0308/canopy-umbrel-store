@@ -1,0 +1,65 @@
+version: "3.7"
+
+# UniFi only serves its interface over HTTPS with its own certificate; Umbrel's proxy speaks
+# plain HTTP to apps, so a small Caddy in front bridges the two (see Caddyfile).
+# MongoDB 4.4 is the newest that runs on a Raspberry Pi 4 and on Celeron/Pentium CPUs without AVX.
+# It sits on a private network that only UniFi can reach.
+
+networks:
+  db: {}
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: canopy-unifi_web_1
+      APP_PORT: 8000
+      # UniFi has its own login
+      PROXY_AUTH_ADD: "false"
+
+  web:
+    image: caddy:2.11.9-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+    restart: on-failure
+    command: ["caddy", "run", "--config", "/etc/caddy/Caddyfile", "--adapter", "caddyfile"]
+    volumes:
+      - ${APP_DATA_DIR}/Caddyfile:/etc/caddy/Caddyfile:ro
+    networks: [default, db]
+
+  unifi:
+    image: linuxserver/unifi-network-application:10.6.109@sha256:31d2bc6f7df15fd737d7995e3907bf24e106e8b55deae22ad7bdea183c9b2e8b
+    restart: on-failure
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      MONGO_USER: root
+      MONGO_PASS: ${APP_SEED}
+      MONGO_HOST: canopy-unifi_db_1
+      MONGO_PORT: "27017"
+      MONGO_DBNAME: unifi
+      MONGO_AUTHSOURCE: admin
+    volumes:
+      - ${APP_DATA_DIR}/data/config:/config
+    ports:
+      - 8080:8080         # devices check in here (inform)
+      - 3478:3478/udp     # STUN
+      - 10001:10001/udp   # device discovery
+    networks:
+      default: {}
+      db:
+        aliases: [unifi]
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: mongo:4.4.30@sha256:4be76f674fc4b27859816811b8baa3c51830eb1dbf4ca81a51e26b79edd662ef
+    restart: on-failure
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: root
+      MONGO_INITDB_ROOT_PASSWORD: ${APP_SEED}
+    volumes:
+      - ${APP_DATA_DIR}/data/db:/data/db
+    networks: [db]
+    healthcheck:
+      test: ["CMD", "mongo", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 10s
+      start_period: 30s

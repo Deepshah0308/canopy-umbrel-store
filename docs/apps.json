@@ -43,7 +43,7 @@
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/feishin.svg",
       "website": "https://github.com/jeffvli/feishin",
       "port": 7408,
-      "updated": "2026-10-23"
+      "updated": "2026-11-04"
     },
     {
       "id": "canopy-gatus",
@@ -87,7 +87,7 @@
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/linkding.svg",
       "website": "https://linkding.link",
       "port": 7405,
-      "updated": "2026-10-23"
+      "updated": "2026-11-04"
     },
     {
       "id": "canopy-listmonk",
@@ -99,6 +99,17 @@
       "website": "https://listmonk.app",
       "port": 7415,
       "updated": "2026-11-23"
+    },
+    {
+      "id": "canopy-metabase",
+      "name": "Metabase",
+      "version": "0.65.7.4",
+      "tagline": "Charts and dashboards from your data, no code needed",
+      "category": "developer",
+      "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/metabase.svg",
+      "website": "https://www.metabase.com",
+      "port": 7417,
+      "updated": null
     },
     {
       "id": "canopy-miniflux",
@@ -142,7 +153,7 @@
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/nzbget.svg",
       "website": "https://nzbget.com",
       "port": 7407,
-      "updated": "2026-10-23"
+      "updated": "2026-11-04"
     },
     {
       "id": "canopy-openhab",
@@ -176,6 +187,39 @@
       "website": "https://b3log.org/siyuan/en/",
       "port": 7404,
       "updated": "2026-11-24"
+    },
+    {
+      "id": "canopy-teslamate",
+      "name": "TeslaMate",
+      "version": "4.5.0",
+      "tagline": "Your Tesla's drives, charging and battery health, logged at home",
+      "category": "automation",
+      "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/teslamate.svg",
+      "website": "https://docs.teslamate.org",
+      "port": 7419,
+      "updated": null
+    },
+    {
+      "id": "canopy-unifi",
+      "name": "UniFi Network",
+      "version": "10.6.109",
+      "tagline": "Run the controller for your Ubiquiti Wi-Fi, switches and gateways",
+      "category": "networking",
+      "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/unifi.svg",
+      "website": "https://ui.com/download/releases/network-server",
+      "port": 7422,
+      "updated": null
+    },
+    {
+      "id": "canopy-unmanic",
+      "name": "Unmanic",
+      "version": "0.4.1",
+      "tagline": "Shrinks and converts your media library automatically",
+      "category": "media",
+      "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/png/unmanic.png",
+      "website": "https://docs.unmanic.app",
+      "port": 7418,
+      "updated": null
     }
   ]
 }
