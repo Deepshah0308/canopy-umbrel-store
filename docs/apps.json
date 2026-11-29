@@ -136,13 +136,13 @@
     {
       "id": "canopy-netdata",
       "name": "Netdata",
-      "version": "2.12.8",
+      "version": "2.12.9",
       "tagline": "Real-time health of your Umbrel: CPU, memory, disks, network and every app",
       "category": "networking",
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/netdata.svg",
       "website": "https://www.netdata.cloud",
       "port": 7401,
-      "updated": "2026-11-28"
+      "updated": "2026-11-29"
     },
     {
       "id": "canopy-nzbget",
