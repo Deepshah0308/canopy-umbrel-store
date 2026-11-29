@@ -2,7 +2,7 @@ manifestVersion: 1
 id: canopy-grist
 category: files
 name: Grist
-version: "1.7.22-1"
+version: "1.7.22-2"
 tagline: "Spreadsheets that work like a database, an Airtable alternative"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/grist.svg
 description: >-
@@ -24,6 +24,6 @@ path: ""
 defaultUsername: ""
 defaultPassword: ""
 releaseNotes: >-
-  Grist no longer gets stuck starting when its formula sandbox check hangs (seen on arm64): the check now gives up after 30 seconds and Grist runs formulas without the sandbox. Also adds screenshots to the App Store page.
+  Updated Grist automatically by Canopy: grist 1.7.22 → 1.7.23. What's new: https://github.com/gristlabs/grist-core/releases
 submitter: Deepshah0308
 submission: https://github.com/Deepshah0308/canopy-umbrel-store

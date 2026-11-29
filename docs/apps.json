@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "apps": [
     {
       "id": "canopy-yams",
@@ -43,7 +43,7 @@
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/feishin.svg",
       "website": "https://github.com/jeffvli/feishin",
       "port": 7408,
-      "updated": "2026-11-04"
+      "updated": "2026-10-23"
     },
     {
       "id": "canopy-gatus",
@@ -59,13 +59,13 @@
     {
       "id": "canopy-grist",
       "name": "Grist",
-      "version": "1.7.22-1",
+      "version": "1.7.22-2",
       "tagline": "Spreadsheets that work like a database, an Airtable alternative",
       "category": "files",
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/grist.svg",
       "website": "https://www.getgrist.com",
       "port": 7416,
-      "updated": "2026-11-23"
+      "updated": "2026-11-29"
     },
     {
       "id": "canopy-jdownloader",
@@ -87,7 +87,7 @@
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/linkding.svg",
       "website": "https://linkding.link",
       "port": 7405,
-      "updated": "2026-11-04"
+      "updated": "2026-10-23"
     },
     {
       "id": "canopy-listmonk",
@@ -109,7 +109,7 @@
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/metabase.svg",
       "website": "https://www.metabase.com",
       "port": 7417,
-      "updated": null
+      "updated": "2026-11-28"
     },
     {
       "id": "canopy-miniflux",
@@ -153,7 +153,7 @@
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/nzbget.svg",
       "website": "https://nzbget.com",
       "port": 7407,
-      "updated": "2026-11-04"
+      "updated": "2026-10-23"
     },
     {
       "id": "canopy-openhab",
@@ -197,7 +197,7 @@
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/teslamate.svg",
       "website": "https://docs.teslamate.org",
       "port": 7419,
-      "updated": null
+      "updated": "2026-11-28"
     },
     {
       "id": "canopy-unifi",
@@ -208,7 +208,7 @@
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/unifi.svg",
       "website": "https://ui.com/download/releases/network-server",
       "port": 7422,
-      "updated": null
+      "updated": "2026-11-28"
     },
     {
       "id": "canopy-unmanic",
@@ -219,7 +219,7 @@
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/png/unmanic.png",
       "website": "https://docs.unmanic.app",
       "port": 7418,
-      "updated": null
+      "updated": "2026-11-28"
     }
   ]
 }
