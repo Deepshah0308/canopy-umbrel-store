@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "apps": [
     {
       "id": "canopy-yams",
@@ -114,13 +114,13 @@
     {
       "id": "canopy-miniflux",
       "name": "Miniflux",
-      "version": "2.3.12",
+      "version": "2.3.13",
       "tagline": "Minimalist, fast RSS reader with no clutter",
       "category": "social",
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/miniflux.svg",
       "website": "https://miniflux.app",
       "port": 7406,
-      "updated": "2026-11-22"
+      "updated": "2026-11-30"
     },
     {
       "id": "canopy-mylar3",
