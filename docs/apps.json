@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-03",
   "apps": [
     {
       "id": "canopy-yams",
@@ -103,13 +103,13 @@
     {
       "id": "canopy-metabase",
       "name": "Metabase",
-      "version": "0.65.7.4",
+      "version": "0.65.8.1",
       "tagline": "Charts and dashboards from your data, no code needed",
       "category": "developer",
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/metabase.svg",
       "website": "https://www.metabase.com",
       "port": 7417,
-      "updated": "2026-11-28"
+      "updated": "2026-12-03"
     },
     {
       "id": "canopy-miniflux",
