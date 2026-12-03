@@ -202,13 +202,13 @@
     {
       "id": "canopy-unifi",
       "name": "UniFi Network",
-      "version": "10.6.109",
+      "version": "10.6.110",
       "tagline": "Run the controller for your Ubiquiti Wi-Fi, switches and gateways",
       "category": "networking",
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/unifi.svg",
       "website": "https://ui.com/download/releases/network-server",
       "port": 7422,
-      "updated": "2026-11-28"
+      "updated": "2026-12-03"
     },
     {
       "id": "canopy-unmanic",

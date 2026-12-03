@@ -2,7 +2,7 @@ manifestVersion: 1
 id: canopy-unifi
 category: networking
 name: UniFi Network
-version: "10.6.109"
+version: "10.6.110"
 tagline: "Run the controller for your Ubiquiti Wi-Fi, switches and gateways"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/unifi.svg
 description: >-
@@ -20,7 +20,7 @@ port: 7422
 defaultUsername: ""
 defaultPassword: ""
 releaseNotes: >-
-  UniFi Network 10.6.109, new to Umbrel.
+  Updated UniFi Network automatically by Canopy: unifi-network-application 10.6.109 rebuilt with the latest security fixes. What's new: https://github.com/linuxserver/docker-unifi-network-application/releases
 dependencies: []
 support: https://github.com/Deepshah0308/canopy-umbrel-store/issues
 gallery:
