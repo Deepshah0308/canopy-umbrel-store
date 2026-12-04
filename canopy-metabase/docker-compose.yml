@@ -11,7 +11,7 @@ services:
       # stays behind the Umbrel login too, so nobody else on your network can finish the first-run setup before you
 
   metabase:
-    image: metabase/metabase:v0.65.8.1@sha256:a1824206aecefa4451a4fe58aebd1490d370b6ec3cea71441134ce0d1d8dd581
+    image: metabase/metabase:v0.65.8.2@sha256:2f8681f7bcb9e754a7f81d2c47c23ccfc31fb96dec1f3b31f733f99cfd112874
     restart: on-failure
     environment:
       MB_DB_TYPE: postgres
