@@ -1,0 +1,18 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: canopy-qdrant_qdrant_1
+      APP_PORT: 6333
+      # apps and scripts call the API directly; the API key protects it
+      PROXY_AUTH_ADD: "false"
+
+  qdrant:
+    image: qdrant/qdrant:v1.20.3@sha256:688a2aad51c5d5321b475f797ba54d706c712988b80a20d4a56bc70b321f3649
+    restart: on-failure
+    environment:
+      QDRANT__SERVICE__API_KEY: ${APP_PASSWORD}
+      QDRANT__TELEMETRY_DISABLED: "true"
+    volumes:
+      - ${APP_DATA_DIR}/data/storage:/qdrant/storage

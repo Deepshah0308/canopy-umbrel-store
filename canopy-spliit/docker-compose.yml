@@ -1,0 +1,40 @@
+version: "3.7"
+
+networks:
+  db: {}
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: canopy-spliit_spliit_1
+      APP_PORT: 3000
+      # groups are shared by link with the people you split with, like on spliit.app
+      PROXY_AUTH_ADD: "false"
+
+  spliit:
+    image: ghcr.io/spliit-app/spliit:1.30.0@sha256:cfaf0f84ef4f11cd3e4c46329039a0f1f51a7d7bf8cc218bf7c1b366e58a99f1
+    restart: on-failure
+    environment:
+      POSTGRES_PRISMA_URL: postgresql://spliit:${APP_SEED}@canopy-spliit_db_1/spliit
+      POSTGRES_URL_NON_POOLING: postgresql://spliit:${APP_SEED}@canopy-spliit_db_1/spliit
+      BASE_URL: http://${DEVICE_DOMAIN_NAME}:7427
+    networks: [default, db]
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: postgres:17.12-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    restart: on-failure
+    environment:
+      POSTGRES_USER: spliit
+      POSTGRES_PASSWORD: ${APP_SEED}
+      POSTGRES_DB: spliit
+      PGDATA: /var/lib/postgresql/data/pgdata
+    volumes:
+      - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data
+    networks: [db]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "spliit"]
+      interval: 10s
+      start_period: 30s

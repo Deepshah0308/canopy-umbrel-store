@@ -1,0 +1,27 @@
+manifestVersion: 1
+id: canopy-litellm
+category: ai
+name: LiteLLM
+version: "1.112.2"
+tagline: "One OpenAI-style API for Ollama, OpenAI, Anthropic, Gemini and more"
+icon: https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/litellm.svg
+description: >-
+  LiteLLM gives every AI model you use, local or cloud, the same OpenAI-compatible API. Point your apps at one address and switch between Ollama, OpenAI, Anthropic, Gemini, Mistral, Groq and over 100 other providers without changing code. Give each app or person its own key with a spending limit, and see usage and costs per key.
+
+
+  Sign in to the web interface as umbrel with the password shown on this page. Add models under Model Management; for Umbrel's Ollama app use http://ollama_ollama_1:11434 as the API base. Apps reach LiteLLM at http://<your-umbrel-ip>:7430 using a key you create in it.
+developer: BerriAI
+website: https://www.litellm.ai
+repo: https://github.com/BerriAI/litellm
+port: 7430
+path: "/ui"
+defaultUsername: "umbrel"
+deterministicPassword: true
+releaseNotes: >-
+  LiteLLM 1.112.2, new to Umbrel.
+dependencies: []
+support: https://github.com/Deepshah0308/canopy-umbrel-store/issues
+gallery:
+  - https://canopystore.app/gallery/canopy-litellm/1.webp
+submitter: Deepshah0308
+submission: https://github.com/Deepshah0308/canopy-umbrel-store

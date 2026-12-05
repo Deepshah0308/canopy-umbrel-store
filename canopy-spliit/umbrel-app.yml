@@ -1,0 +1,28 @@
+manifestVersion: 1
+id: canopy-spliit
+category: finance
+name: Spliit
+version: "1.30.0"
+tagline: "Split shared expenses with friends, a Splitwise alternative"
+icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/spliit.svg
+description: >-
+  Spliit keeps track of shared costs for trips, roommates and dinners out. Create a group, add who paid for what and how to split it (evenly, by shares, by percentage or exact amounts), and Spliit works out who owes whom with the fewest payments. There are categories, recurring expenses, multiple currencies and a CSV export.
+
+
+  There are no accounts: share a group's link with the people in it and anyone with the link can view and add expenses. Spliit doesn't sit behind your Umbrel login, so anyone on your network who has a group's link can open it, the same as on spliit.app.
+developer: Sebastien Castiel
+website: https://spliit.app
+repo: https://github.com/spliit-app/spliit
+port: 7427
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: >-
+  Spliit 1.30.0, new to Umbrel.
+dependencies: []
+support: https://github.com/Deepshah0308/canopy-umbrel-store/issues
+gallery:
+  - https://canopystore.app/gallery/canopy-spliit/1.webp
+  - https://canopystore.app/gallery/canopy-spliit/2.webp
+submitter: Deepshah0308
+submission: https://github.com/Deepshah0308/canopy-umbrel-store

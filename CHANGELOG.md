@@ -1,5 +1,14 @@
 # Changelog
 
+## Canopy (5 December 2026)
+Five more apps Umbrel users asked for that aren't in any Umbrel store:
+- **New app: Traccar 6.18.1**, a live map and trip history for phones, cars and GPS trackers, on port 7426. Trackers and the Traccar Client app report to port 7431. Asked for on umbrel-apps (#6115).
+- **New app: Spliit 1.30.0**, which tracks shared costs for trips and roommates and works out who owes whom, on port 7427. Asked for on umbrel-apps (#4959).
+- **New app: Cleanuparr 2.11.3**, which removes stalled, slow and malware downloads from Sonarr, Radarr and your torrent client, on port 7428. Works with YAMS. Asked for in Umbrel's app-request thread.
+- **New app: Qdrant 1.20.3**, a vector database for AI search, on port 7429, protected by an API key shown on its App Store page. Asked for on umbrel-apps (#4229).
+- **New app: LiteLLM 1.112.2**, one OpenAI-compatible API in front of Ollama and 100+ AI providers, on port 7430. Asked for on umbrel-apps (#5605).
+- All five install and run on amd64 and arm64.
+
 ## Canopy (28 November 2026)
 Four apps Umbrel users asked for that aren't in Umbrel's own store:
 - **New app: TeslaMate 4.5.0**, a data logger for your Tesla with 24 Grafana dashboards for drives, charging, efficiency and battery health, on port 7419 (dashboards on 7423). Asked for on umbrel-apps (#481).

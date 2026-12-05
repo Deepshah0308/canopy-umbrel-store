@@ -68,6 +68,11 @@ It's also the home of **YAMS**, a complete media server (Jellyfin, Sonarr, Radar
 | **Metabase** | Charts and dashboards from your databases, no code needed | Not on any Umbrel store |
 | **Unmanic** | Shrinks and converts your media library automatically | Not on any Umbrel store |
 | **UniFi Network** | Controller for Ubiquiti Wi-Fi, switches and gateways | Big Bear has 10.5; Denny's is on 9.0, no longer maintained, and doesn't open the port devices check in on. This one is 10.6 and its database runs on a Raspberry Pi 4 and on CPUs without AVX |
+| **Traccar** | Live map and trip history for phones, cars and GPS trackers | Not on any Umbrel store |
+| **Spliit** | Split shared costs with friends and roommates, a Splitwise alternative | Not on any Umbrel store |
+| **Cleanuparr** | Removes stalled, slow and malware downloads from Sonarr, Radarr and your torrent client | Not on any Umbrel store |
+| **Qdrant** | Vector database for AI search and RAG apps | Not on any Umbrel store |
+| **LiteLLM** | One OpenAI-compatible API for Ollama and 100+ AI providers, with per-key spending limits | Not on any Umbrel store |
 
 The website always shows each app's current version and when it was last updated.
 <!-- --8<-- [end:apps] -->

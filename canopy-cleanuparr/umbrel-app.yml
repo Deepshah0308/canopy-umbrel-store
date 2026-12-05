@@ -1,0 +1,29 @@
+manifestVersion: 1
+id: canopy-cleanuparr
+category: media
+name: Cleanuparr
+version: "2.11.3"
+tagline: "Clears stalled, slow and fake downloads from Sonarr and Radarr"
+icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/png/cleanuparr.png
+description: >-
+  Cleanuparr watches your download queue and removes what's stuck: stalled or very slow torrents, downloads that failed to import, and malicious files disguised as videos. It then asks Sonarr or Radarr to search for a better release, and can clean up seeding torrents once they've done their job. Everything is set up in its web interface.
+
+
+  It works with qBittorrent, Transmission, Deluge and others, alongside Sonarr, Radarr, Lidarr, Readarr and Whisparr. With YAMS, use http://canopy-yams_web_1:8080/sonarr and /radarr as the addresses, and http://canopy-yams_web_1:8080/qbittorrent/ for qBittorrent. YAMS already includes Decluttarr, which does a similar job without a web interface, so turn that off in YAMS if you use this. On first open, create your Cleanuparr account.
+developer: Cleanuparr contributors
+website: https://cleanuparr.github.io/Cleanuparr/
+repo: https://github.com/Cleanuparr/Cleanuparr
+port: 7428
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: >-
+  Cleanuparr 2.11.3, new to Umbrel.
+dependencies: []
+support: https://github.com/Deepshah0308/canopy-umbrel-store/issues
+gallery:
+  - https://canopystore.app/gallery/canopy-cleanuparr/1.webp
+  - https://canopystore.app/gallery/canopy-cleanuparr/2.webp
+  - https://canopystore.app/gallery/canopy-cleanuparr/3.webp
+submitter: Deepshah0308
+submission: https://github.com/Deepshah0308/canopy-umbrel-store

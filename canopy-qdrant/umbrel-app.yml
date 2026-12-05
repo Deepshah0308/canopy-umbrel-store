@@ -1,0 +1,28 @@
+manifestVersion: 1
+id: canopy-qdrant
+category: ai
+name: Qdrant
+version: "1.20.3"
+tagline: "Vector database for AI search and chat-with-your-documents"
+icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/qdrant.svg
+description: >-
+  Qdrant stores embeddings, the numeric fingerprints AI models make of text and images, and finds the closest matches in milliseconds. It's the memory behind "chat with your documents" (RAG), semantic search and recommendations, and works with LangChain, LlamaIndex, n8n, Open WebUI and Ollama-based tools.
+
+
+  The web dashboard opens with this app; sign in to it with the API key, which is the password shown on this page. Other apps on your Umbrel reach Qdrant at http://canopy-qdrant_qdrant_1:6333, and other devices at http://<your-umbrel-ip>:7429, sending the key in the api-key header.
+developer: Qdrant
+website: https://qdrant.tech
+repo: https://github.com/qdrant/qdrant
+port: 7429
+path: "/dashboard"
+defaultUsername: ""
+deterministicPassword: true
+releaseNotes: >-
+  Qdrant 1.20.3, new to Umbrel.
+dependencies: []
+support: https://github.com/Deepshah0308/canopy-umbrel-store/issues
+gallery:
+  - https://canopystore.app/gallery/canopy-qdrant/1.webp
+  - https://canopystore.app/gallery/canopy-qdrant/2.webp
+submitter: Deepshah0308
+submission: https://github.com/Deepshah0308/canopy-umbrel-store

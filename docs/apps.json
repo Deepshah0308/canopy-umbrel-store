@@ -35,6 +35,17 @@
       "updated": "2026-11-10"
     },
     {
+      "id": "canopy-cleanuparr",
+      "name": "Cleanuparr",
+      "version": "2.11.3",
+      "tagline": "Clears stalled, slow and fake downloads from Sonarr and Radarr",
+      "category": "media",
+      "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/png/cleanuparr.png",
+      "website": "https://cleanuparr.github.io/Cleanuparr/",
+      "port": 7428,
+      "updated": null
+    },
+    {
       "id": "canopy-feishin",
       "name": "Feishin",
       "version": "1.17.0",
@@ -43,7 +54,7 @@
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/feishin.svg",
       "website": "https://github.com/jeffvli/feishin",
       "port": 7408,
-      "updated": "2026-10-23"
+      "updated": "2026-11-04"
     },
     {
       "id": "canopy-gatus",
@@ -87,7 +98,7 @@
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/linkding.svg",
       "website": "https://linkding.link",
       "port": 7405,
-      "updated": "2026-10-23"
+      "updated": "2026-11-04"
     },
     {
       "id": "canopy-listmonk",
@@ -99,6 +110,17 @@
       "website": "https://listmonk.app",
       "port": 7415,
       "updated": "2026-11-23"
+    },
+    {
+      "id": "canopy-litellm",
+      "name": "LiteLLM",
+      "version": "1.112.2",
+      "tagline": "One OpenAI-style API for Ollama, OpenAI, Anthropic, Gemini and more",
+      "category": "ai",
+      "icon": "https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/litellm.svg",
+      "website": "https://www.litellm.ai",
+      "port": 7430,
+      "updated": null
     },
     {
       "id": "canopy-metabase",
@@ -153,7 +175,7 @@
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/nzbget.svg",
       "website": "https://nzbget.com",
       "port": 7407,
-      "updated": "2026-10-23"
+      "updated": "2026-11-04"
     },
     {
       "id": "canopy-openhab",
@@ -165,6 +187,17 @@
       "website": "https://www.openhab.org",
       "port": 7403,
       "updated": "2026-11-20"
+    },
+    {
+      "id": "canopy-qdrant",
+      "name": "Qdrant",
+      "version": "1.20.3",
+      "tagline": "Vector database for AI search and chat-with-your-documents",
+      "category": "ai",
+      "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/qdrant.svg",
+      "website": "https://qdrant.tech",
+      "port": 7429,
+      "updated": null
     },
     {
       "id": "canopy-rustfs",
@@ -189,6 +222,17 @@
       "updated": "2026-11-24"
     },
     {
+      "id": "canopy-spliit",
+      "name": "Spliit",
+      "version": "1.30.0",
+      "tagline": "Split shared expenses with friends, a Splitwise alternative",
+      "category": "finance",
+      "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/spliit.svg",
+      "website": "https://spliit.app",
+      "port": 7427,
+      "updated": null
+    },
+    {
       "id": "canopy-teslamate",
       "name": "TeslaMate",
       "version": "4.5.0",
@@ -198,6 +242,17 @@
       "website": "https://docs.teslamate.org",
       "port": 7419,
       "updated": "2026-11-28"
+    },
+    {
+      "id": "canopy-traccar",
+      "name": "Traccar",
+      "version": "6.18.1",
+      "tagline": "Track phones, cars and GPS trackers on your own map",
+      "category": "automation",
+      "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/png/traccar.png",
+      "website": "https://www.traccar.org",
+      "port": 7426,
+      "updated": null
     },
     {
       "id": "canopy-unifi",

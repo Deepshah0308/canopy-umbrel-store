@@ -1,0 +1,44 @@
+version: "3.7"
+
+networks:
+  db: {}
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: canopy-litellm_litellm_1
+      APP_PORT: 4000
+      # AI apps call the API directly; keys made in LiteLLM protect it
+      PROXY_AUTH_ADD: "false"
+
+  litellm:
+    image: ghcr.io/berriai/litellm:v1.112.2@sha256:3c608333c550304e7fbfa2bcfc0cb9d6a901bba99d9b797d0ea1e3dcb268ed6f
+    restart: on-failure
+    environment:
+      DATABASE_URL: postgresql://litellm:${APP_SEED}@canopy-litellm_db_1:5432/litellm
+      # admin key for the API; the web interface signs in as umbrel with the password on the App Store page
+      LITELLM_MASTER_KEY: sk-${APP_PASSWORD}
+      UI_USERNAME: umbrel
+      UI_PASSWORD: ${APP_PASSWORD}
+      STORE_MODEL_IN_DB: "True"
+      LITELLM_TELEMETRY: "False"
+    networks: [default, db]
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: postgres:17.12-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    restart: on-failure
+    environment:
+      POSTGRES_USER: litellm
+      POSTGRES_PASSWORD: ${APP_SEED}
+      POSTGRES_DB: litellm
+      PGDATA: /var/lib/postgresql/data/pgdata
+    volumes:
+      - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data
+    networks: [db]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "litellm"]
+      interval: 10s
+      start_period: 30s

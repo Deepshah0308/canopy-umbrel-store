@@ -1,0 +1,17 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: canopy-traccar_traccar_1
+      APP_PORT: 8082
+
+  traccar:
+    image: traccar/traccar:6.18.1@sha256:8fb8b477131f9f46987c53e10cc67be98e9d9757acb11402421feaeb39be8b34
+    restart: on-failure
+    ports:
+      # where phones running Traccar Client send their location (OsmAnd protocol)
+      - 7431:5055
+    volumes:
+      - ${APP_DATA_DIR}/data/data:/opt/traccar/data
+      - ${APP_DATA_DIR}/data/logs:/opt/traccar/logs

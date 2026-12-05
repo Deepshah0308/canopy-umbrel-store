@@ -1,0 +1,27 @@
+manifestVersion: 1
+id: canopy-traccar
+category: automation
+name: Traccar
+version: "6.18.1"
+tagline: "Track phones, cars and GPS trackers on your own map"
+icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/png/traccar.png
+description: >-
+  Traccar shows where your phones, cars and GPS trackers are on a live map, keeps their trip history, and alerts you when one enters or leaves a place, speeds or goes offline. It works with the free Traccar Client app for iPhone and Android and with more than 2,000 GPS tracker models, all without a third-party cloud.
+
+
+  On first open, register an account; the first account becomes the administrator. In Traccar Client, set the server URL to http://<your-umbrel-ip>:7431. To report from outside your home, connect the phone to your Umbrel with Tailscale.
+developer: Anton Tananaev
+website: https://www.traccar.org
+repo: https://github.com/traccar/traccar
+port: 7426
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: >-
+  Traccar 6.18.1, new to Umbrel.
+dependencies: []
+support: https://github.com/Deepshah0308/canopy-umbrel-store/issues
+gallery:
+  - https://canopystore.app/gallery/canopy-traccar/1.webp
+submitter: Deepshah0308
+submission: https://github.com/Deepshah0308/canopy-umbrel-store
