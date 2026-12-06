@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-06",
   "apps": [
     {
       "id": "canopy-yams",
@@ -43,7 +43,7 @@
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/png/cleanuparr.png",
       "website": "https://cleanuparr.github.io/Cleanuparr/",
       "port": 7428,
-      "updated": null
+      "updated": "2026-12-04"
     },
     {
       "id": "canopy-feishin",
@@ -54,7 +54,7 @@
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/feishin.svg",
       "website": "https://github.com/jeffvli/feishin",
       "port": 7408,
-      "updated": "2026-11-04"
+      "updated": "2026-10-23"
     },
     {
       "id": "canopy-gatus",
@@ -81,13 +81,13 @@
     {
       "id": "canopy-jdownloader",
       "name": "JDownloader 2",
-      "version": "26.11.2",
+      "version": "26.12.1",
       "tagline": "Download manager for file hosts, video sites and link lists",
       "category": "networking",
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/jdownloader.svg",
       "website": "https://jdownloader.org",
       "port": 7402,
-      "updated": "2026-11-26"
+      "updated": "2026-12-06"
     },
     {
       "id": "canopy-linkding",
@@ -98,7 +98,7 @@
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/linkding.svg",
       "website": "https://linkding.link",
       "port": 7405,
-      "updated": "2026-11-04"
+      "updated": "2026-10-23"
     },
     {
       "id": "canopy-listmonk",
@@ -120,7 +120,7 @@
       "icon": "https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/litellm.svg",
       "website": "https://www.litellm.ai",
       "port": 7430,
-      "updated": null
+      "updated": "2026-12-04"
     },
     {
       "id": "canopy-metabase",
@@ -175,7 +175,7 @@
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/nzbget.svg",
       "website": "https://nzbget.com",
       "port": 7407,
-      "updated": "2026-11-04"
+      "updated": "2026-10-23"
     },
     {
       "id": "canopy-openhab",
@@ -197,7 +197,7 @@
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/qdrant.svg",
       "website": "https://qdrant.tech",
       "port": 7429,
-      "updated": null
+      "updated": "2026-12-04"
     },
     {
       "id": "canopy-rustfs",
@@ -230,7 +230,7 @@
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/spliit.svg",
       "website": "https://spliit.app",
       "port": 7427,
-      "updated": null
+      "updated": "2026-12-04"
     },
     {
       "id": "canopy-teslamate",
@@ -252,7 +252,7 @@
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/png/traccar.png",
       "website": "https://www.traccar.org",
       "port": 7426,
-      "updated": null
+      "updated": "2026-12-04"
     },
     {
       "id": "canopy-unifi",
