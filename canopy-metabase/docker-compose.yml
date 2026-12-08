@@ -11,7 +11,7 @@ services:
       # stays behind the Umbrel login too, so nobody else on your network can finish the first-run setup before you
 
   metabase:
-    image: metabase/metabase:v0.65.8.2@sha256:2f8681f7bcb9e754a7f81d2c47c23ccfc31fb96dec1f3b31f733f99cfd112874
+    image: metabase/metabase:v0.65.8.3@sha256:e3452160d3985c27e45ef4b0894dcae165d0d0f82a227cd7dd4c2afe4cb4f13a
     restart: on-failure
     environment:
       MB_DB_TYPE: postgres
@@ -29,7 +29,7 @@ services:
 
   # Metabase's own settings and saved questions live here; its built-in H2 file isn't safe for long-term use
   db:
-    image: postgres:17.12-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    image: postgres:17.12-alpine@sha256:cc4e2396139bef278ab10859a6c70354cdf388d845381a01ca0aadce12f104c0
     restart: on-failure
     environment:
       POSTGRES_USER: metabase
