@@ -2,7 +2,7 @@ manifestVersion: 1
 id: canopy-listmonk
 category: social
 name: Listmonk
-version: "6.2.0"
+version: "6.2.1"
 tagline: "Newsletters and mailing lists you run yourself"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/listmonk.svg
 description: >-
@@ -24,6 +24,6 @@ path: ""
 defaultUsername: "umbrel"
 deterministicPassword: true
 releaseNotes: >-
-  Listmonk 6.2.0, new to Umbrel.
+  Updated Listmonk automatically by Canopy: postgres 17.12-alpine rebuilt with the latest security fixes. What's new: https://github.com/knadh/listmonk/releases
 submitter: Deepshah0308
 submission: https://github.com/Deepshah0308/canopy-umbrel-store
