@@ -2,7 +2,7 @@ manifestVersion: 1
 id: canopy-litellm
 category: ai
 name: LiteLLM
-version: "1.112.2"
+version: "1.112.3"
 tagline: "One OpenAI-style API for Ollama, OpenAI, Anthropic, Gemini and more"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/litellm.svg
 description: >-
@@ -18,7 +18,7 @@ path: "/ui"
 defaultUsername: "umbrel"
 deterministicPassword: true
 releaseNotes: >-
-  LiteLLM 1.112.2, new to Umbrel.
+  Updated LiteLLM automatically by Canopy: litellm v1.112.2 → v1.112.3; postgres 17.12-alpine rebuilt with the latest security fixes. What's new: https://github.com/BerriAI/litellm/releases
 dependencies: []
 support: https://github.com/Deepshah0308/canopy-umbrel-store/issues
 gallery:
