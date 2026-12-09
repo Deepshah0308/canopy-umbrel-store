@@ -2,7 +2,7 @@ manifestVersion: 1
 id: canopy-unifi
 category: networking
 name: UniFi Network
-version: "10.6.110"
+version: "10.6.111"
 tagline: "Run the controller for your Ubiquiti Wi-Fi, switches and gateways"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/unifi.svg
 description: >-
