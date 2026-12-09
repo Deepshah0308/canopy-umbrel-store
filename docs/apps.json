@@ -125,13 +125,13 @@
     {
       "id": "canopy-metabase",
       "name": "Metabase",
-      "version": "0.65.8.3",
+      "version": "0.65.9.1",
       "tagline": "Charts and dashboards from your data, no code needed",
       "category": "developer",
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/metabase.svg",
       "website": "https://www.metabase.com",
       "port": 7417,
-      "updated": "2026-12-08"
+      "updated": "2026-12-09"
     },
     {
       "id": "canopy-miniflux",
