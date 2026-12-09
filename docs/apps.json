@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "apps": [
     {
       "id": "canopy-yams",
@@ -114,13 +114,13 @@
     {
       "id": "canopy-litellm",
       "name": "LiteLLM",
-      "version": "1.112.3",
+      "version": "1.113.0",
       "tagline": "One OpenAI-style API for Ollama, OpenAI, Anthropic, Gemini and more",
       "category": "ai",
       "icon": "https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/litellm.svg",
       "website": "https://www.litellm.ai",
       "port": 7430,
-      "updated": "2026-12-08"
+      "updated": "2026-12-09"
     },
     {
       "id": "canopy-metabase",
