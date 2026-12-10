@@ -213,13 +213,13 @@
     {
       "id": "canopy-siyuan",
       "name": "SiYuan",
-      "version": "3.8.12",
+      "version": "3.9.0",
       "tagline": "Private notes and knowledge base with blocks, links and databases",
       "category": "files",
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/siyuan.svg",
       "website": "https://b3log.org/siyuan/en/",
       "port": 7404,
-      "updated": "2026-11-24"
+      "updated": "2026-12-10"
     },
     {
       "id": "canopy-spliit",
