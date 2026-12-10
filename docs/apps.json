@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "apps": [
     {
       "id": "canopy-yams",
@@ -103,13 +103,13 @@
     {
       "id": "canopy-listmonk",
       "name": "Listmonk",
-      "version": "6.2.1",
+      "version": "6.2.2",
       "tagline": "Newsletters and mailing lists you run yourself",
       "category": "social",
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/listmonk.svg",
       "website": "https://listmonk.app",
       "port": 7415,
-      "updated": "2026-12-08"
+      "updated": "2026-12-10"
     },
     {
       "id": "canopy-litellm",

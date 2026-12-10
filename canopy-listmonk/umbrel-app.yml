@@ -2,7 +2,7 @@ manifestVersion: 1
 id: canopy-listmonk
 category: social
 name: Listmonk
-version: "6.2.1"
+version: "6.2.2"
 tagline: "Newsletters and mailing lists you run yourself"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/listmonk.svg
 description: >-
