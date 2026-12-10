@@ -136,13 +136,13 @@
     {
       "id": "canopy-miniflux",
       "name": "Miniflux",
-      "version": "2.3.14",
+      "version": "2.3.15",
       "tagline": "Minimalist, fast RSS reader with no clutter",
       "category": "social",
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/miniflux.svg",
       "website": "https://miniflux.app",
       "port": 7406,
-      "updated": "2026-12-08"
+      "updated": "2026-12-10"
     },
     {
       "id": "canopy-mylar3",
