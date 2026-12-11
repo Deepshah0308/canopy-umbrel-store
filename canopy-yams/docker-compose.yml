@@ -36,7 +36,7 @@ services:
   # every app and creates the media folders. Safe to re-run; never overwrites.
   # ---------------------------------------------------------------------------
   init:
-    image: python:3.12.16-alpine@sha256:f78d4aeebc7903c6a445e7480e2d765dc0f67e6d235564e66f1f556172e60612
+    image: python:3.12.16-alpine@sha256:bc21b0346f531d55bcf3759f1f03df668fa0f0ba6bb1f5fa50f395f9dd680ea7
     command: ["python", "-u", "/app/setup/seed.py"]
     restart: "no"
     environment:
@@ -61,13 +61,13 @@ services:
   # (plain Python, no custom image needed). It uses the Docker socket only to
   # read logs from, inspect, stop, start and restart this app's own containers.
   dashboard:
-    image: python:3.12.16-alpine@sha256:f78d4aeebc7903c6a445e7480e2d765dc0f67e6d235564e66f1f556172e60612
+    image: python:3.12.16-alpine@sha256:bc21b0346f531d55bcf3759f1f03df668fa0f0ba6bb1f5fa50f395f9dd680ea7
     command: ["python", "-u", "/app/dashboard/server.py"]
     restart: on-failure
     environment:
       APP_PREFIX: canopy-yams
       JELLYFIN_PORT: "8097"
-      YAMS_VERSION: "1.5.5"
+      YAMS_VERSION: "1.5.6"
       DATA_DIR: /yams
       BACKUP_DIR: /backups
       API_SOCK: /sock/dashboard.sock
