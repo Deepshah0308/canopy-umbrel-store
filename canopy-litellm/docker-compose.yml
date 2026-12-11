@@ -12,7 +12,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   litellm:
-    image: ghcr.io/berriai/litellm:v1.113.1@sha256:e66ca4822ce39747f4e27137370bc426d49432d5f0097ea23dfc4aafa4980aab
+    image: ghcr.io/berriai/litellm:v1.113.2@sha256:c4f105ce8091b5db83d35af2a6774002e446ee72b5969761be475cb9f096993a
     restart: on-failure
     environment:
       DATABASE_URL: postgresql://litellm:${APP_SEED}@canopy-litellm_db_1:5432/litellm
