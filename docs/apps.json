@@ -114,7 +114,7 @@
     {
       "id": "canopy-litellm",
       "name": "LiteLLM",
-      "version": "1.113.5",
+      "version": "1.113.6",
       "tagline": "One OpenAI-style API for Ollama, OpenAI, Anthropic, Gemini and more",
       "category": "ai",
       "icon": "https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/litellm.svg",
