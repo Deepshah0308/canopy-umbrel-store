@@ -191,13 +191,13 @@
     {
       "id": "canopy-qdrant",
       "name": "Qdrant",
-      "version": "1.20.3",
+      "version": "1.20.4",
       "tagline": "Vector database for AI search and chat-with-your-documents",
       "category": "ai",
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/qdrant.svg",
       "website": "https://qdrant.tech",
       "port": 7429,
-      "updated": "2026-12-04"
+      "updated": "2026-12-16"
     },
     {
       "id": "canopy-rustfs",
