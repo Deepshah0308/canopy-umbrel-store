@@ -2,7 +2,7 @@ manifestVersion: 1
 id: canopy-teslamate
 category: automation
 name: TeslaMate
-version: "4.5.0"
+version: "4.5.1"
 tagline: "Your Tesla's drives, charging and battery health, logged at home"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/teslamate.svg
 description: >-
@@ -17,7 +17,7 @@ port: 7419
 defaultUsername: "umbrel"
 deterministicPassword: true
 releaseNotes: >-
-  TeslaMate 4.5.0, new to Umbrel.
+  Updated TeslaMate automatically by Canopy: postgres 18.7-trixie rebuilt with the latest security fixes. What's new: https://github.com/teslamate-org/teslamate/releases
 dependencies: []
 support: https://github.com/Deepshah0308/canopy-umbrel-store/issues
 gallery:
