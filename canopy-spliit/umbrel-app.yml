@@ -2,7 +2,7 @@ manifestVersion: 1
 id: canopy-spliit
 category: finance
 name: Spliit
-version: "1.30.3"
+version: "1.30.4"
 tagline: "Split shared expenses with friends, a Splitwise alternative"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/spliit.svg
 description: >-
