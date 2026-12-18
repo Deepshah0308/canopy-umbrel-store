@@ -12,7 +12,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   litellm:
-    image: ghcr.io/berriai/litellm:v1.114.0@sha256:083269b7619034e75be8fbbd04aa05abadcdd509cc48b786338bd81bf5754ab4
+    image: ghcr.io/berriai/litellm:v1.114.1@sha256:978a6546f3789c5632eed2416c3fd9e908632d7ce330ab9ba3d48fe1022029d6
     restart: on-failure
     environment:
       DATABASE_URL: postgresql://litellm:${APP_SEED}@canopy-litellm_db_1:5432/litellm
@@ -28,7 +28,7 @@ services:
         condition: service_healthy
 
   db:
-    image: postgres:17.12-alpine@sha256:af0fdbc877fc571fd90e131fc083cd84b6ab35e2123a34192592c016cffb8428
+    image: postgres:17.12-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
     restart: on-failure
     environment:
       POSTGRES_USER: litellm
