@@ -7,7 +7,7 @@ services:
       APP_PORT: 8090
 
   mylar3:
-    image: linuxserver/mylar3:0.11.0@sha256:2aecfd36a677b596ff2ab41ffc508ee344ef04689828f1a385fcf2f9efe5ed71
+    image: linuxserver/mylar3:0.11.0@sha256:7f62d9e2a1a37a8e4ce7ff4aee77f029cf9a753e239e5a7a69f6fd1dd77856b1
     restart: on-failure
     environment:
       PUID: "1000"
