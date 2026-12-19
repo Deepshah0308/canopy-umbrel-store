@@ -2,7 +2,7 @@ manifestVersion: 1
 id: canopy-teslamate
 category: automation
 name: TeslaMate
-version: "4.5.1"
+version: "4.5.2"
 tagline: "Your Tesla's drives, charging and battery health, logged at home"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/teslamate.svg
 description: >-
