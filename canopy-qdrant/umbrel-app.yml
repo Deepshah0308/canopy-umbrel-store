@@ -2,7 +2,7 @@ manifestVersion: 1
 id: canopy-qdrant
 category: ai
 name: Qdrant
-version: "1.20.4"
+version: "1.21.0"
 tagline: "Vector database for AI search and chat-with-your-documents"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/qdrant.svg
 description: >-
@@ -18,7 +18,7 @@ path: "/dashboard"
 defaultUsername: ""
 deterministicPassword: true
 releaseNotes: >-
-  Updated Qdrant automatically by Canopy: qdrant v1.20.3 → v1.20.4. What's new: https://github.com/qdrant/qdrant/releases
+  Updated Qdrant automatically by Canopy: qdrant v1.20.4 → v1.21.0. What's new: https://github.com/qdrant/qdrant/releases
 dependencies: []
 support: https://github.com/Deepshah0308/canopy-umbrel-store/issues
 gallery:
