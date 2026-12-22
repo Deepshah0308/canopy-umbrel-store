@@ -2,7 +2,7 @@ manifestVersion: 1
 id: canopy-cleanuparr
 category: media
 name: Cleanuparr
-version: "2.11.3"
+version: "2.11.4"
 tagline: "Clears stalled, slow and fake downloads from Sonarr and Radarr"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/png/cleanuparr.png
 description: >-
@@ -18,7 +18,7 @@ path: ""
 defaultUsername: ""
 defaultPassword: ""
 releaseNotes: >-
-  Cleanuparr 2.11.3, new to Umbrel.
+  Updated Cleanuparr automatically by Canopy: cleanuparr 2.11.3 → 2.11.4. What's new: https://github.com/Cleanuparr/Cleanuparr/releases
 dependencies: []
 support: https://github.com/Deepshah0308/canopy-umbrel-store/issues
 gallery:
