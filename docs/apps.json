@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "apps": [
     {
       "id": "canopy-yams",
@@ -37,13 +37,13 @@
     {
       "id": "canopy-cleanuparr",
       "name": "Cleanuparr",
-      "version": "2.11.4",
+      "version": "2.11.5",
       "tagline": "Clears stalled, slow and fake downloads from Sonarr and Radarr",
       "category": "media",
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/png/cleanuparr.png",
       "website": "https://cleanuparr.github.io/Cleanuparr/",
       "port": 7428,
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "id": "canopy-feishin",
