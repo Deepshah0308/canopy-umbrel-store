@@ -81,13 +81,13 @@
     {
       "id": "canopy-jdownloader",
       "name": "JDownloader 2",
-      "version": "26.12.1",
+      "version": "26.12.2",
       "tagline": "Download manager for file hosts, video sites and link lists",
       "category": "networking",
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/jdownloader.svg",
       "website": "https://jdownloader.org",
       "port": 7402,
-      "updated": "2026-12-06"
+      "updated": "2026-12-23"
     },
     {
       "id": "canopy-linkding",
