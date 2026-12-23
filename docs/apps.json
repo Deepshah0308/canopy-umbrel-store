@@ -235,13 +235,13 @@
     {
       "id": "canopy-teslamate",
       "name": "TeslaMate",
-      "version": "4.5.2",
+      "version": "4.5.3",
       "tagline": "Your Tesla's drives, charging and battery health, logged at home",
       "category": "automation",
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/teslamate.svg",
       "website": "https://docs.teslamate.org",
       "port": 7419,
-      "updated": "2026-12-19"
+      "updated": "2026-12-23"
     },
     {
       "id": "canopy-traccar",

@@ -17,7 +17,7 @@ services:
       # TeslaMate has no login of its own, so it stays behind your Umbrel login
 
   teslamate:
-    image: teslamate/teslamate:4.5.0@sha256:a285b02171a789cf2af5075502d2ec9034b58a42db777a30ae86aef2d0c12af4
+    image: teslamate/teslamate:4.6.0@sha256:30d781392e3633f01ef3071fbf1bc771233f69c185abdbe9f45e453992d74c61
     restart: on-failure
     environment:
       <<: *db
@@ -51,7 +51,7 @@ services:
 
   # TeslaMate's dashboards; opened from TeslaMate's menu, signs in with the username and password on the App Store page
   grafana:
-    image: teslamate/grafana:4.5.0@sha256:598c65f4fbefaccc213d16fde5b86b5e71366bd391c00b28ff64b976e0841dde
+    image: teslamate/grafana:4.6.0@sha256:3862ea54b2e5b7bc77c27be9291cde27481509ca4ce1ad0fbeed43b457e28598
     restart: on-failure
     user: "1000:1000"
     environment:
