@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "apps": [
     {
       "id": "canopy-yams",
@@ -70,13 +70,13 @@
     {
       "id": "canopy-grist",
       "name": "Grist",
-      "version": "1.7.22-2",
+      "version": "1.7.22-3",
       "tagline": "Spreadsheets that work like a database, an Airtable alternative",
       "category": "files",
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/svg/grist.svg",
       "website": "https://www.getgrist.com",
       "port": 7416,
-      "updated": "2026-11-29"
+      "updated": "2026-12-30"
     },
     {
       "id": "canopy-jdownloader",
