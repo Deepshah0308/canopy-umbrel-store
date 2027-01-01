@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2027-01-01",
   "apps": [
     {
       "id": "canopy-yams",
@@ -147,13 +147,13 @@
     {
       "id": "canopy-mylar3",
       "name": "Mylar3",
-      "version": "0.11.9",
+      "version": "0.11.10",
       "tagline": "Comic book automation: follows series and grabs new issues",
       "category": "media",
       "icon": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/png/mylar.png",
       "website": "https://mylarcomics.com",
       "port": 7410,
-      "updated": "2026-12-25"
+      "updated": "2027-01-01"
     },
     {
       "id": "canopy-netdata",
